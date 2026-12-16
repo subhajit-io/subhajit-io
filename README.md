@@ -50,21 +50,22 @@ I am a **Software Engineer & AIML Architect** pursuing my **B.Tech in Computer S
 
 ## ● Flagship Projects
 
-### 🛡️ [01. FINDRR](https://github.com/subhajit-io/Findrr) — 100% On-Device Financial Discipline Vault
-> **Live Web:** [letusfindrr.pages.dev](https://letusfindrr.pages.dev) • **Architecture Spec:** [github.com/subhajit-io/Findrr](https://github.com/subhajit-io/Findrr)
-- **Local-First SQLite Engine:** Complete financial transactions and budgets live exclusively on your phone with zero SMS scraping and zero remote telemetry.
-- **Lyra Micro-AI Assistant:** Sub-1MB on-device NLU engine querying local SQLite in **<8ms** with zero cloud API token fees.
-- **Arena Multiplayer Kingdoms:** Income-equalized financial RPG where players conquer 50 virtual territories based on a normalized **Discipline Score**.
-- **Tech Stack:** Android (Jetpack Compose M3), Room (SQLite), Kotlin Coroutines, AES-256-GCM, Razorpay UPI SDK.
+### 🛡️ [01. FINDRR](https://github.com/subhajit-io/Findrr) — 100% Free, 100% On-Device Personal Finance Vault
+> **Live Web:** [letusfindrr.pages.dev](https://letusfindrr.pages.dev) • **Source & Releases:** [github.com/subhajit-io/Findrr](https://github.com/subhajit-io/Findrr)
+- **Zero-Trust On-Device Architecture:** Zero accounts, zero login/OTP, zero ads, and zero trackers (`AD_ID` removed) — all financial data stays encrypted locally on Android.
+- **Hardware-Backed Encryption:** Financial repositories encrypted via **Android Keystore AES-256-GCM**, plus **PBKDF2-HMAC-SHA256** PIN-encrypted Private Notes that auto-lock and wipe from memory on background.
+- **Mindful Spending & UPI QR:** On-device **CameraX + ML Kit** UPI QR scanner paired with a **5-Second Mindful Pause**, Unified Total Money (Banks, Wallets, Cash), and manual local Restore Points (JSON/CSV).
+- **Tech Stack:** Android (Jetpack Compose M3), Kotlin, Android Keystore AES-256-GCM, PBKDF2-HMAC-SHA256, CameraX, ML Kit, WorkManager.
+
+### 💻 [02. CHERM](https://github.com/subhajit-io/Cherm) — Interactive Terminal Companion & TUI Engine
+> **Source:** [github.com/subhajit-io/Cherm](https://github.com/subhajit-io/Cherm)
+- **IDE-Grade Terminal Dashboard:** Keyboard-navigable Python TUI bringing local code analysis and developer productivity directly into the terminal.
+- **Automated Static Analysis:** Built-in real-time Big-O complexity estimation and automated secret scanning to catch leaks before commit.
+- **Tech Stack:** Python, TUI Engine, AST Static Analysis, Secret Scanning.
 
 ---
 
 ## ● Collaborative Ventures & Startups
-
-### 🎓 [UCAP](https://github.com/subhajit-io) — Social Learning & Real-Time Mentorship
-- **Role:** Co-Founder & Full-Stack Architect *(with Shusovan Dutta)*
-- **Overview:** Virtual classrooms combining Jitsi WebRTC video, Monaco IDE live code execution, and interactive whiteboards.
-- **Tech Stack:** Next.js 16, NestJS, Supabase (PostgreSQL + RBAC), Monaco Editor, WebRTC.
 
 ### 🏛️ [Memento](https://sih-26-memento-teal.vercel.app/) — Smart India Hackathon (SIH 2026)
 - **Role:** Co-Engineer & Platform Developer *(Problem Statement 43)*
@@ -72,22 +73,21 @@ I am a **Software Engineer & AIML Architect** pursuing my **B.Tech in Computer S
 - **Overview:** Jharkhand state civic innovation portal connecting citizen community grievances to university HEIs for research-driven resolution.
 - **Tech Stack:** Next.js, React, Civic Tech, AI Routing, Tailwind CSS.
 
-### 🛡️ [Zuard](https://zuard-topaz.vercel.app/) — Brand Governance & Pre-Screening Engine
+### 🛡️ [Zuard](https://zuard-topaz.vercel.app/) — Deterministic Brand Governance Engine
 - **Role:** Co-Engineer & AI Pipeline Architect
 - **Team:** Sambu Chowdhury, Mousumi Bag, Rana Tarafdar, Subhajit Das
-- **Overview:** Deterministic brand compliance pre-screening engine with sub-5ms static AST workers, OpenCV WCAG contrast, and zero-hallucination multimodal RAG.
-- **Tech Stack:** Python, FastAPI, asyncio, SQLite, OpenCV, RAG, PyMuPDF.
+- **Overview:** Sub-5ms static AST pre-screening engine with OpenCV WCAG 2.1 contrast analysis and zero-hallucination multimodal RAG.
+- **Tech Stack:** Python, FastAPI, asyncio, SQLite, OpenCV, Multimodal RAG, PyMuPDF.
 
 ---
 
 ## ● Open-Source Tools & Research
 
-- **[Cherm](https://github.com/subhajit-io/Cherm)** *(Python)* — Interactive terminal companion and CLI assistant for local code analysis and developer productivity.
-- **[Schegent](https://github.com/subhajit-io/Schegent)** *(Jupyter Notebook)* — Local-first calendar & schedule RAG pipeline combining regex parsing with Qwen 2.5 1.5B line-by-line CoT scanning.
-- **[presend](https://github.com/subhajit-io/presend)** *(HTML)* — 100% deterministic client-side privacy shield stripping PII before text is transmitted to cloud AI models.
-- **[Visual-Tokenizer](https://github.com/subhajit-io/Visual-Tokenizer)** *(HTML)* — Interactive visual learning platform demonstrating Byte Pair Encoding (BPE) tokenization in real time.
+- **[Schegent](https://github.com/subhajit-io/Schegent)** *(Jupyter Notebook / Python)* — Local-first calendar & schedule RAG pipeline combining regex parsing with Qwen 2.5 1.5B line-by-line CoT scanning for hallucination-free time queries.
+- **[presend](https://github.com/subhajit-io/presend)** *(HTML / JS)* — 100% deterministic client-side privacy shield that strips PII before text is transmitted to cloud AI models.
+- **[Visual-Tokenizer](https://github.com/subhajit-io/Visual-Tokenizer)** *(HTML / JS)* — Interactive visual learning platform demonstrating Byte Pair Encoding (BPE) tokenization and token merging in real time.
 - **[TensorTonic-Solutions](https://github.com/subhajit-io/TensorTonic-Solutions)** *(Python)* — High-performance implementations and solutions for deep learning tensor compute challenges.
-- **[python-tic-tac-toe-ai](https://github.com/subhajit-io/python-tic-tac-toe-ai)** *(Python)* — Three-tier Python game engine ranging from heuristic logic to an optimal Minimax decision algorithm.
+- **[python-tic-tac-toe-ai](https://github.com/subhajit-io/python-tic-tac-toe-ai)** *(Python)* — Three-tier Python game engine progressing from heuristic logic to an optimal Minimax decision algorithm.
 
 ---
 
