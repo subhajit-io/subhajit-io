@@ -26,7 +26,6 @@
 <p align="center">
   <a href="https://findrrsubhajit.runs-on.dev"><img src="https://img.shields.io/badge/●_PORTFOLIO-findrrsubhajit.runs--on.dev-00E676?style=flat-square&logo=safari&logoColor=black" alt="Portfolio"></a>
   <a href="https://letusfindrr.pages.dev"><img src="https://img.shields.io/badge/●_FINDRR-00E676?style=flat-square&logo=android&logoColor=black" alt="Findrr"></a>
-  <a href="https://mydrawer.pages.dev"><img src="https://img.shields.io/badge/●_SOLUTIONS_DRAWER-D71921?style=flat-square&logo=pwa&logoColor=white" alt="Solutions Drawer"></a>
   <a href="https://findrrsubhajit.substack.com"><img src="https://img.shields.io/badge/●_SUBSTACK-FF6719?style=flat-square&logo=substack&logoColor=white" alt="Substack"></a>
   <a href="https://www.linkedin.com/in/findrrsubhajit/"><img src="https://img.shields.io/badge/●_LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://canva.link/cpc3vxhkdja03dc"><img src="https://img.shields.io/badge/●_CURRICULUM_VITAE-38BDF8?style=flat-square&logo=adobeacrobatreader&logoColor=black" alt="Resume"></a>
@@ -57,18 +56,6 @@ I am a **Software Engineer & AIML Architect** pursuing my **B.Tech in Computer S
 - **Lyra Micro-AI Assistant:** Sub-1MB on-device NLU engine querying local SQLite in **<8ms** with zero cloud API token fees.
 - **Arena Multiplayer Kingdoms:** Income-equalized financial RPG where players conquer 50 virtual territories based on a normalized **Discipline Score**.
 - **Tech Stack:** Android (Jetpack Compose M3), Room (SQLite), Kotlin Coroutines, AES-256-GCM, Razorpay UPI SDK.
-
-### 📦 [02. SOLUTIONS DRAWER](https://mydrawer.pages.dev/) — Sovereign Android App Store & PWA Platform
-> *Status: Building • Under Development (Not Launched)* • **Preview:** [mydrawer.pages.dev](https://mydrawer.pages.dev/)
-- **Bypassing App Monopolies:** Minimalist web application catalog and WebAPK distributor eliminating invasive corporate surveillance and tracking.
-- **Drawer Protect Engine:** Client-side binary SHA-256 validation ensuring zero-compromise application delivery.
-- **Tech Stack:** Next.js 16, TypeScript, Cloudflare D1 Edge SQLite, Cloudflare Pages, AWS S3 Presigned.
-
-### 🚀 03. LAUNUP — Zero-URL Software Discovery & Founder Launchpad
-> *Status: Active Preview • Launching Soon*
-- **"You tell your problems. We'll handle the rest."**
-- Zero-URL problem-first software discovery platform where users test sandboxed tools directly via `@handle.launup` sovereign handles.
-- **Tech Stack:** Next.js 15, Solutions Drawer Unified Identity, PBKDF2-SHA512, Client Sandboxes.
 
 ---
 
@@ -168,6 +155,6 @@ I am a **Software Engineer & AIML Architect** pursuing my **B.Tech in Computer S
 [![Curriculum Vitae](https://img.shields.io/badge/●_RESUME-VIEW_CV-38BDF8?style=for-the-badge&logo=adobeacrobatreader&logoColor=black)](https://canva.link/cpc3vxhkdja03dc)
 
 <br>
-<sub>Designed with the Solutions Drawer Industrial Minimalist Identity • Engineered by Subhajit Das</sub>
+<sub>Engineered by Subhajit Das</sub>
 
 </div>
