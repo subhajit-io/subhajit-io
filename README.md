@@ -93,6 +93,17 @@ I am a **Software Engineer & AIML Architect** pursuing my **B.Tech in Computer S
 
 ---
 
+## ● Open-Source Tools & Research
+
+- **[Cherm](https://github.com/subhajit-io/Cherm)** *(Python)* — Interactive terminal companion and CLI assistant for local code analysis and developer productivity.
+- **[Schegent](https://github.com/subhajit-io/Schegent)** *(Jupyter Notebook)* — Local-first calendar & schedule RAG pipeline combining regex parsing with Qwen 2.5 1.5B line-by-line CoT scanning.
+- **[presend](https://github.com/subhajit-io/presend)** *(HTML)* — 100% deterministic client-side privacy shield stripping PII before text is transmitted to cloud AI models.
+- **[Visual-Tokenizer](https://github.com/subhajit-io/Visual-Tokenizer)** *(HTML)* — Interactive visual learning platform demonstrating Byte Pair Encoding (BPE) tokenization in real time.
+- **[TensorTonic-Solutions](https://github.com/subhajit-io/TensorTonic-Solutions)** *(Python)* — High-performance implementations and solutions for deep learning tensor compute challenges.
+- **[python-tic-tac-toe-ai](https://github.com/subhajit-io/python-tic-tac-toe-ai)** *(Python)* — Three-tier Python game engine ranging from heuristic logic to an optimal Minimax decision algorithm.
+
+---
+
 ## ● Technical Toolkit & Stack
 
 <table>
